@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<title>Back to the car…</title>
+<p>Returning to the car server…</p>
+<script>
+// Tesla's login sends the browser here (a public address Tesla accepts); pass its answer on to the car server,
+// which is only reachable from the car's Wi-Fi or home network.
+location.replace('https://fred-car.duckdns.org/tesla/callback' + location.search);
+</script>
